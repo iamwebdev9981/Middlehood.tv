@@ -1,0 +1,7 @@
+# ignore all files in any directory named wp-admin
+*.zip
+
+wp-content/
+*.log
+config.bat
+node_modules
